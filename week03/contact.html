@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา</title>
+</head>
+
+<body>
+
+    <main>
+        <h1>ติดต่อเรา</h1>
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>แบบฟอร์มติดต่อ</legend>
+
+                <div>
+                    <label for="name">ชื่อ</label>
+                    <input type="text" id="name" name="name" required />
+                </div>
+                <br>
+
+                <div>
+                    <label for="email">อีเมล</label>
+                    <input type="email" id="email" name="email" required />
+                </div>
+                <br>
+
+                <div>
+                    <label for="topic">หัวข้อ</label>
+                    <select id="topic" name="topic">
+                        <option value="question">สอบถามทั่วไป</option>
+                        <option value="complaint">แจ้งปัญหา</option>
+                    </select>
+                </div>
+                <br>
+
+                <div>
+                    <label for="phone">เบอร์โทรศัพท์</label>
+                    <input type="tel" id="phone" name="phone" placeholder="0812345678" pattern="0[0-9]{9}"
+                        maxlength="10" required />
+                </div>
+                <br>
+
+                <div>
+                    <label for="message">ข้อความ</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <br>
+
+                <button type="submit">ส่งข้อความ</button>
+                <button type="button">&times;</button>
+            </fieldset>
+        </form>
+    </main>
+
+</body>
+</ul> <a href="http://localhost:8080/">พอร์ตโฟลิโอ</a>
+<footer>
+    <p>&copy; 2569 เจตนิพัทธ์ มงคลศิลป์</p>
+</footer>
+
+</html>
